@@ -1,0 +1,5 @@
+# Rust build output
+target/
+
+# SQLite database files (local data, never commit)
+*.db

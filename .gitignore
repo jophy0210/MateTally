@@ -3,3 +3,6 @@ target/
 
 # SQLite database files (local data, never commit)
 *.db
+
+# Local data folder (databases, photos)
+core/data/

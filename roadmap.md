@@ -2,9 +2,10 @@
 
 ## Core
 
-- Account: email + password, access and refresh tokens, device sessions
+- Account: email + password, access and refresh tokens, device sessions, admin rights, last seen time
 - OAuth2 and OIDC login (external IdP, e.g. Pocket ID)
-- Person: name, nickname, notes, photo, birthday, company, job
+- Person: name, nickname, notes
+- Work history: company, job title, dates; many per person
 - Contact methods: many phones, emails, addresses, URLs, social and chat handles
 - Relationships: custom types (each with its opposite), links both ways
 - Groups: custom colour, members
@@ -81,3 +82,27 @@
 
 - Languages: English and Chinese (Traditional and Simplified)
 - Dark and light theme
+
+## Tables
+
+- account
+- person
+- contact_method
+- important_date
+- relationship_type
+- relationship
+- person_group
+- person_group_member
+- job
+- debt
+- repayment
+- ledger_event
+- tag
+- ledger_event_tag
+- diary_entry
+- diary_entry_person
+- custom_field
+- custom_field_option
+- custom_field_value
+- device_session
+- api_token

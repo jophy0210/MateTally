@@ -4,7 +4,7 @@ MateTally is a personal CRM you run yourself. It keeps people's details,
 records what people owe you, and gives each person a favour score, like a
 petty ledger.
 
-- Single user for now. Android app first.
+- Multi-user from the start. Android app first.
 - Licence: AGPL-3.0 (see LICENSE).
 
 ## Status
@@ -19,6 +19,7 @@ This project is built with help from AI. You are welcome to help build it too. B
 
 ## Files
 
+- [core/](core/) — Rust core: database schema and data layer
 - [roadmap.md](roadmap.md) — future features
 - [develop.md](develop.md) — developer guide (language part only so far)
 - [languages/](languages/) — UI text files: en-GB, zh-HK, zh-CN

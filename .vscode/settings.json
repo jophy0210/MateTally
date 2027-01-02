@@ -3,5 +3,7 @@
   "code-runner.saveFileBeforeRun": true,
   "code-runner.executorMap": {
     "rust": "cargo run --manifest-path \"$workspaceRoot/core/Cargo.toml\""
-  }
+  },
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000
 }
